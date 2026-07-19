@@ -40,7 +40,9 @@ def menu():
     print("3. Remove Tasks")
     print("4. Exit")
 
+# Stores all tasks
 tasks = []
+
 # Main program loop 
 while True:
     menu()
